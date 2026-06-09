@@ -1,0 +1,40 @@
+# Android Build Artifacts
+/build
+/app/build
+/app/release
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Android Studio / IntelliJ / IDE
+*.iml
+.idea/
+.gradle/
+local.properties
+.externalNativeBuild
+.cxx/
+/captures
+.navigation/
+assetWizardSettings.xml
+
+# Kotlin
+/bin
+/gen
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Misc
+*.log
+*.bak
+*.swp
+/scratch/
